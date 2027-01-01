@@ -1,23 +1,38 @@
-# E-Commerce Business Analytics Project
+# E-Commerce Business Analytics
 
-## Dataset notice
-This is a **simulated educational dataset**, generated with a fixed random seed. It is not a real company's transaction history. The project intentionally includes missing values, duplicate rows, and quantity outliers in the raw file so the cleaning workflow can be demonstrated.
+## Project Overview
+An analysis of e-commerce data covering data cleaning, KPIs, exploratory charts, revenue forecasting and a Power BI dashboard.
 
-## Files
-- `ecommerce_raw_data.csv`: raw dataset (includes controlled quality issues)
-- `ecommerce_cleaned_data.csv`: cleaned dataset with engineered date and margin features
-- `analysis.py`: reproducible cleaning and KPI analysis
-- `dashboard.py`: interactive Streamlit dashboard
-- `forecast_model.py`: monthly revenue forecast with holdout evaluation
-- `sales_forecast_2026.csv`: 12-month forecast output
-- `forecast_model_metrics.json`: holdout evaluation metrics
-- `visualizations/`: 15 EDA charts
-- `Project_Report.pdf`: written report with findings and recommendations
+## Dataset Notice
+This is a simulated educational dataset, generated with a fixed random seed. It is not a real company's transaction history. The raw file intentionally includes missing values, duplicate rows and quantity outliers to demonstrate cleaning. All monetary values are illustrative USD.
 
-## Run
-```bash
-pip install -r requirements.txt
-python analysis.py
-streamlit run dashboard.py
-```
-Dashboard runs locally in your browser. All monetary values are illustrative USD.
+## Tools
+Python, Power BI
+
+## What's Included
+- Data cleaning with engineered date and margin features
+- KPI analysis
+- Charts on revenue, profit, categories, regions, channels and customers
+- Monthly revenue forecast with holdout evaluation
+- Power BI dashboard and written report
+
+## Sample Charts
+![Monthly revenue](01_monthly_revenue.png)
+
+![Revenue by category](03_category_revenue.png)
+
+![Sales forecast](16_sales_forecast.png)
+
+## Project Files
+| File | Description |
+|---|---|
+| `ecommerce_raw_data.csv` | Raw dataset |
+| `ecommerce_cleaned_data.csv` | Cleaned dataset |
+| `analysis.py` | Cleaning and KPI analysis |
+| `forecast_model.py` | Revenue forecast model |
+| `forecast_model_metrics.json` | Forecast evaluation results |
+| `kpi_summary.json` | KPI summary |
+| `insights_and_recommendations.txt` | Findings and recommendations |
+| `ECommerce_Business_Analytics_Dashboard.pbix` | Power BI dashboard |
+| `Project_Report.pdf` | Project report |
+| `01`–`16` PNG files | Charts |
