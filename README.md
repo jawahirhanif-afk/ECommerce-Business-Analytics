@@ -66,11 +66,11 @@ Python, Power BI
 
 ## E-commerce Power BI Dashboard Preview
 
-### Executive Overview
-![Executive Overview](./Executive_Overview.png)
+### 1. Executive Summary
+![Executive Summary](https://raw.githubusercontent.com/jawahirhanif-afk/ECommerce-Business-Analytics/main/Executive_Summary.png)
 
-### Sales Analysis
-![Sales Analysis](./Sales_Analysis.png)
+### 2. Sales and Product Analysis
+![Sales and Product Analysis](https://raw.githubusercontent.com/jawahirhanif-afk/ECommerce-Business-Analytics/main/Sales_and_product_analysis.png)
 
-### Product & Customer Insights
-![Product & Customer Insights](./Product_Customer_Insights.png)
+### 3. Product & Customer Insights
+![Product & Customer Insights](https://raw.githubusercontent.com/jawahirhanif-afk/ECommerce-Business-Analytics/main/Product_Customer_Insights.png)
