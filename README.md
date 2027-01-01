@@ -16,6 +16,33 @@ Python, Power BI
 - Monthly revenue forecast with holdout evaluation
 - Power BI dashboard and written report
 
+## Key Figures
+| Measure | Result |
+|---|---|
+| Total revenue | $734,375.92 |
+| Total profit (modeled) | $277,327.71 |
+| Profit margin | 37.8% |
+| Orders | 6,500 |
+| Average order value | $112.98 |
+| Customers | 1,799 |
+| Repeat-customer share | 88.2% |
+
+## Key Findings
+- Electronics was the top category: $312,746.98, about 43% of revenue, with the highest margin (39.7%)
+- Sports had the lowest category revenue ($58,584.10)
+- Beauty had the lowest profit margin (35.2%)
+- West led the regions ($191,969.28) and East was lowest ($179,148.61), a fairly small gap
+- Website was the largest sales channel ($310,368.60)
+- November had the highest average transaction revenue
+- Latest-year revenue was $200,420.24, up 8.5% on the year before
+
+## Recommendations
+- Keep Electronics well stocked and monitor its margin
+- Review the Sports product range and test bundles
+- Set discount limits by category and check margins before promotions
+- Use repeat-purchase reminders and customer segments to support retention
+- Plan inventory around monthly sales patterns
+
 ## Sample Charts
 ![Monthly revenue](01_monthly_revenue.png)
 
