@@ -63,3 +63,14 @@ Python, Power BI
 | `ECommerce_Business_Analytics_Dashboard.pbix` | Power BI dashboard |
 | `Project_Report.pdf` | Project report |
 | `01`–`16` PNG files | Charts |
+
+## E-commerce Power BI Dashboard Preview
+
+### 1. Executive Overview
+![Executive Overview](Executive_Overview.png)
+
+### 2. Sales Analysis
+![Sales Analysis](Sales_Analysis.png)
+
+### 3. Product & Customer Insights
+![Product & Customer Insights](Product_Customer_Insights.png)
